@@ -18,7 +18,7 @@ document.querySelectorAll(".carousel").forEach((carousel) => {
       if (scrollPosition < carouselWidth - cardWidth * 3) {
         scrollPosition += cardWidth;
         $inner.animate({ scrollLeft: scrollPosition }, 800);
-      }
+      } я
     });
 
     $carousel.find(".carousel-control-prev").on("click", function () {
