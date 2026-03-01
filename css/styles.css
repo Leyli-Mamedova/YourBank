@@ -1,0 +1,605 @@
+* {
+    box-sizing: border-box;
+    font-family: "Lexend", sans-serif;
+}
+
+body {
+    background-color: #1A1A1A;
+    margin: 0;
+}
+
+.green-color {
+    color: #CAFF33;
+}
+
+.green-bg {
+    background-color: #CAFF33;
+}
+
+.offcanvas {
+    background-color: #1A1A1A;
+    width: 80vw !important;
+    max-width: 300px;
+}
+
+.offcanvas-header {
+    border-bottom: 1px solid #2a2a2a;
+    padding: 1.2rem 1.5rem;
+    justify-content: space-between;
+}
+
+.mobile-close-btn {
+    background: none;
+    border: 1px solid #444;
+    color: #fff;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.mobile-close-btn:hover {
+    border-color: #CAFF33;
+    color: #CAFF33;
+}
+
+.offcanvas-body .nav-link {
+    font-size: 1.1rem;
+}
+
+.offcanvas-body .nav-link:hover {
+    color: #CAFF33 !important;
+}
+
+#header-div {
+    border: 1px solid #262626;
+    background-color: #1C1C1C;
+    border-radius: 100px;
+    padding: 12px 34px;
+    font-size: 18px;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.nav-item {
+    padding: 0 8px;
+}
+
+.nav-item:hover {
+    background-color: rgb(43, 43, 43);
+    border-radius: 36px;
+    padding: 0 8px;
+}
+
+.careers-body {
+    background-color: #1A1A1A;
+}
+
+.log-in-button {
+    background-color: #CAFF33;
+    padding: 14px 30px;
+}
+
+.acc-in-button {
+    background-color: #CAFF33;
+    border-radius: 30px;
+    white-space: nowrap;
+    padding: 14px 0;
+}
+
+.bg-color-grey {
+    background-color: #1C1C1C;
+}
+
+.text-grey {
+    color: #B3B3B3;
+}
+
+.yourbank-1 {
+    border-radius: 20px 0 80px 20px;
+    background-color: #1A1A1A;
+    z-index: 2;
+    width: 50%;
+    position: absolute;
+    padding: 40px;
+}
+
+.yourbank-2 img {
+    object-fit: cover;
+    overflow: hidden;
+    top: 0;
+    right: 0;
+}
+
+.yourbank-2 {
+    filter: grayscale(100%);
+    right: 0;
+    width: 70%;
+    margin-left: auto;
+}
+
+.values-blocks {
+    border-left: 1px solid #CAFF33;
+}
+
+.benefits-beg {
+    max-width: 90%;
+}
+
+.inform-div {
+    background-color: #1C1C1C;
+    padding: 20px;
+    background: linear-gradient(110deg, rgba(202, 255, 51, 0.2) 0%, rgba(28, 28, 28, 1) 20%, #1C1C1C 100%);
+    border: 1px solid rgba(58, 70, 23, 0.2) !important;
+}
+
+.row2 {
+    border-top: 1px dashed #363636;
+}
+
+footer {
+    background-color: #1C1C1C;
+    padding: 100px 0 50px;
+}
+
+.social-media {
+    border-radius: 50%;
+    width: 34px;
+    height: 34px;
+    background-color: #CAFF33;
+}
+
+.social-media img {
+    width: 18px;
+    height: 18px;
+}
+
+.footer-box {
+    background-color: #1A1A1A;
+    border: 1px solid #262626;
+    border-radius: 100px;
+    padding: 10px;
+}
+
+hr {
+    color: #363636;
+}
+
+.thin {
+    font-weight: 200;
+}
+
+.text-box {
+    background-color: #1C1C1C;
+    border: 1px solid #262626;
+    padding: 50px;
+}
+
+.location-box {
+    background-color: #1A1A1A;
+    border: 1px solid #262626;
+    width: fit-content;
+}
+
+.requirements-li {
+    line-height: 1.9;
+}
+
+.faq-section {
+    background-color: #1A1A1A;
+}
+
+.faq-title {
+    font-size: 40px;
+    color: white;
+}
+
+.faq-card {
+    background-color: #1A1A1A;
+    border: 1px solid #262626;
+    border-radius: 20px;
+    padding: 40px;
+    height: 100%;
+}
+
+.faq-card h5 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.faq-btn {
+    background-color: #1C1C1C;
+    border: 1px solid #262626;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 50px;
+}
+
+.questions {
+    font-size: 16px;
+}
+
+.extra {
+    margin: 100px 0;
+}
+
+.general {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.security-bg {
+    background-color: #1C1C1C;
+    border-radius: 40px;
+    background: linear-gradient(110deg, rgba(202, 255, 51, 0.2) 0%, rgba(28, 28, 28, 1) 20%, #1C1C1C 100%);
+}
+
+.cards-wrapper {
+    top: 45px;
+}
+
+.secure-div {
+    background-color: #1C1C1C;
+    padding: 50px;
+    width: 45%;
+    border: 1px solid #262626;
+    background: linear-gradient(110deg, rgba(202, 255, 51, 0.2) 0%, rgba(28, 28, 28, 1) 20%, #1C1C1C 100%);
+}
+
+.sue {
+    border-top: 2px solid #B3B3B3 !important;
+    opacity: 1 !important;
+    width: 17%;
+}
+
+.signup {
+    max-width: 70%;
+    margin: auto;
+    padding: 80px;
+}
+
+.signup-inputs {
+    background-color: #1C1C1C;
+    border: 1px solid #262626;
+}
+
+.signup-inputs:focus {
+    outline: none;
+    border: 1px solid #5b5b5b;
+}
+
+.sign-btn {
+    background-color: #CAFF33;
+    border-radius: 30px;
+    padding: 10px 0;
+}
+
+.log-btn {
+    background-color: #262626;
+    border-radius: 30px;
+    padding: 10px 0;
+}
+
+.auth-wrapper {
+    width: 50%;
+}
+
+.continue-text {
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.sign-btn:hover,
+.sign-btn:focus {
+    background-color: #CAFF33 !important;
+}
+
+.log-btn:hover,
+.log-btn:focus {
+    background-color: #262626 !important;
+}
+
+.images {
+    overflow: hidden;
+}
+
+.inf1 {
+    border-right: 1px dashed #363636;
+}
+
+.p-height {
+    min-height: 100px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    -webkit-line-clamp: 4;
+    max-height: 4.5em;
+    line-height: 1.5em;
+}
+
+.div-height {
+    min-height: 250px;
+}
+
+.ul-height {
+    min-height: 250px;
+}
+
+.footer-bottom {
+    background-color: #1A1A1A;
+    border: 1px solid #262626;
+}
+
+.footer-bottom {
+    border-radius: 100px;
+}
+
+.tab-buttons {
+    background-color: #1C1C1C;
+    border: 1px solid #262626;
+    border-radius: 82px;
+    padding: 14px;
+}
+
+.tab-btn {
+    background-color: #262626;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 18px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#lorem {
+    font-size: 14px;
+}
+
+.tab-btn.active {
+    background-color: #CAFF33;
+    color: #000;
+}
+
+/* double2 */
+
+.carousel img {
+    width: 70px;
+    max-height: 70px;
+    border-radius: 50%;
+    margin: 0 1rem;
+    overflow: hidden;
+}
+
+.carousel-inner {
+    padding: 1em;
+}
+
+.card {
+    background-color: #1A1A1A;
+}
+
+.card-title {
+    color: #CAFF33;
+}
+
+.quotes hr {
+    color: #5b5b5b;
+    width: 30%;
+}
+
+.carousel .card {
+    margin: 0 0.5em;
+    border: 0;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 3rem;
+    height: 3rem;
+    background-color: #262626;
+    color: #CAFF33;
+    border-radius: 50%;
+    border: 1px solid #5b5b5b;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.carousel-section,
+#individuals {
+    background-color: #1A1A1A;
+}
+
+.card-text {
+    min-height: 170px;
+}
+
+.carousel-dots-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.carousel-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #555;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.carousel-dot.active {
+    background: #CAFF33;
+}
+
+@media (min-width:992px) {
+    .carousel-dots-wrapper {
+        display: none;
+    }
+}
+
+@media screen and (min-width: 576px) {
+    .carousel-inner {
+        display: flex;
+        width: 90%;
+        margin-inline: auto;
+        padding: 1em 0;
+        overflow: hidden;
+    }
+
+    /* .carousel-item {
+        display: block;
+        margin-right: 0;
+        flex: 0 0 calc(100% / 1);
+    } */
+}
+
+@media screen and (min-width: 992px) {
+    .carousel-item {
+        display: block;
+        margin-right: 0;
+        flex: 0 0 calc(100% / 3);
+    }
+}
+
+
+@media (max-width: 992px) {
+
+
+    .log-in-button {
+        background-color: transparent;
+        color: white !important;
+        padding: 0;
+    }
+
+    #header-div {
+        border-radius: 50px;
+    }
+
+    .que {
+        max-width: 100%;
+    }
+
+    .benefits-beg {
+        max-width: 100%;
+    }
+
+    .yourbank-1 {
+        border-radius: 20px;
+        width: 100%;
+        position: relative;
+        padding: 24px;
+        top: -20px;
+    }
+
+    .yourbank-2 {
+        width: 100%;
+    }
+
+    .inform-div {
+        width: 100%;
+    }
+
+    .inf1 {
+        border-bottom: 1px dashed #363636;
+        border-right: none;
+    }
+
+    .secure-div {
+        padding: 24px;
+        width: 100%;
+    }
+
+    .security-bg {
+        background: none;
+        border-radius: 0;
+    }
+
+    .cards-wrapper {
+        top: 0;
+    }
+
+    .faq-card {
+        padding: 30px;
+    }
+
+
+    .general {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .text-box {
+        padding: 20px;
+    }
+
+    .signup {
+        max-width: calc(100vw - 40px);
+        padding: 30px 20px;
+    }
+
+    .sue {
+        width: 100% !important;
+    }
+
+    .auth-wrapper {
+        width: 100%;
+    }
+
+    .footer-bottom {
+        border-radius: 14px;
+    }
+
+    .footer-bottom-div {
+        border-radius: 100px !important;
+    }
+
+    .footer-bottom-div .icons {
+        transform: translateY(-48px);
+        position: absolute;
+    }
+
+    .card-text {
+        padding-top: 20px;
+    }
+
+    .card {
+        padding: 0;
+        border-radius: 40px;
+    }
+
+    .card h5 {
+        margin: 0;
+    }
+
+    .carousel img {
+        width: 50px;
+        max-height: 50px;
+        border-radius: 50%;
+        margin: 0 1rem;
+        overflow: hidden;
+    }
+
+    .carousel-item {
+        border: 1px solid #363636;
+        border-radius: 14px;
+        padding: 20px;
+    }
+
+    .buttons-div {
+        width: 100%;
+    }
+
+
+}
